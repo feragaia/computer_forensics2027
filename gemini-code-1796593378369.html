@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tema 1: Procedimientos y Fuentes de Evidencia | Cómputo Forense</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- MENÚ LATERAL -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-tag">UNIDAD I // DFIR</span>
+      <h1>Cómputo Forense</h1>
+      <p>Fundamentos y procesos</p>
+    </div>
+
+    <ul class="nav-menu">
+      <li class="nav-label">Contenidos de la Unidad</li>
+      <li>
+        <a href="index.html" class="nav-link active">
+          <span class="unit-num">01</span> Procedimientos y fuentes de evidencia
+        </a>
+      </li>
+      <li>
+        <a href="tema2.html" class="nav-link">
+          <span class="unit-num">02</span> Roles, responsabilidades y ética
+        </a>
+      </li>
+      <li>
+        <a href="tema3.html" class="nav-link">
+          <span class="unit-num">03</span> Normas, estándares y legislación
+        </a>
+      </li>
+      <li>
+        <a href="tema4.html" class="nav-link">
+          <span class="unit-num">04</span> Fases en el cómputo forense
+        </a>
+      </li>
+      <li>
+        <a href="tema5.html" class="nav-link">
+          <span class="unit-num">05</span> Peritaje informático
+        </a>
+      </li>
+      <li class="nav-label" style="margin-top: 1rem;">Evaluación</li>
+      <li>
+        <a href="examen.html" class="nav-link">
+          <span class="unit-num">EX</span> Autoevaluación Unidad I
+        </a>
+      </li>
+    </ul>
+
+    <div class="sidebar-footer">
+      ISO/IEC 27037 • NIST SP 800-61
+    </div>
+  </aside>
+
+  <!-- CONTENIDO DERECHO -->
+  <div class="main-wrapper">
+    <header class="topbar">
+      <div class="breadcrumb">unidad_I / <span>01_procedimientos_y_evidencia</span></div>
+      <div class="status-badge">● INTEGRIDAD Y CADENA DE CUSTODIA</div>
+    </header>
+
+    <main class="content-container">
+      
+      <!-- CONTENIDO DESPLEGADO -->
+      <section class="theory-card">
+        <div class="unit-header">
+          <div class="unit-meta">
+            <span class="tag">TEMA 1</span>
+            <span class="tag">NIST SP 800-61</span>
+            <span class="tag">EVIDENCIA DIGITAL</span>
+          </div>
+          <h2>1. Procedimientos y fuentes de evidencia en el cómputo forense</h2>
+        </div>
+
+        <div class="subtopic-grid">
+          <div class="subtopic-box">
+            <h3>1.1 Concepto de cómputo forense</h3>
+            <p>Disciplina que aplica técnicas científicas y metodológicas para <strong>identificar, preservar, adquirir, analizar y presentar evidencia digital</strong>, con el fin de que sea admisible en un proceso judicial o investigación interna.</p>
+            <p><strong>Importancia:</strong> Permite responder a incidentes de seguridad, sustentar peritajes, atribuir responsabilidades y cumplir con marcos legales, evitando la contaminación o pérdida de pruebas.</p>
+          </div>
+
+          <div class="subtopic-box">
+            <h3>1.2 Tipos de cibercrímenes</h3>
+            <ul>
+              <li><strong>Confidencialidad:</strong> Acceso no autorizado, interceptación, espionaje.</li>
+              <li><strong>Integridad:</strong> Modificación o destrucción de datos, sabotaje.</li>
+              <li><strong>Disponibilidad:</strong> Denegación de servicio (DoS/DDoS), ransomware.</li>
+              <li><strong>Económicos:</strong> Fraude electrónico, phishing, clonación de tarjetas.</li>
+              <li><strong>Intimidad:</strong> Difusión de datos personales, sextorsión.</li>
+              <li><strong>Contenido y mixtos:</strong> Pornografía infantil, ciberacoso, suplantación de identidad.</li>
+            </ul>
+          </div>
+
+          <div class="subtopic-box">
+            <h3>1.3 Procedimientos de respuesta a incidentes</h3>
+            <p>Fases basadas en <strong>NIST SP 800-61</strong>, anteponiendo en el ámbito forense la preservación de evidencia antes de alterar el sistema:</p>
+            <div class="flow-steps">
+              <span class="flow-step">1. Preparación</span>
+              <span class="flow-step">2. Detección y análisis</span>
+              <span class="flow-step">3. Contención</span>
+              <span class="flow-step">4. Erradicación</span>
+              <span class="flow-step">5. Recuperación</span>
+              <span class="flow-step">6. Lecciones aprendidas</span>
+            </div>
+          </div>
+
+          <div class="subtopic-box">
+            <h3>1.4 Investigación y evidencia digital</h3>
+            <p>La <strong>investigación forense</strong> determina qué ocurrió, cómo, cuándo y quién. La <strong>evidencia digital</strong> es toda información almacenada o transmitida en formato binario con valor probatorio (archivos, logs, correos, metadatos, RAM, tráfico de red).</p>
+            <p>Debe ser: <strong>relevante, auténtica, íntegra y con cadena de custodia documentada</strong>.</p>
+          </div>
+        </div>
+
+        <div class="highlight-banner">
+          <strong>Saber Hacer asociado:</strong> Construir imágenes de disco duro (clonado bit a bit con verificación hash), recuperar datos borrados y desarrollar peritajes informáticos.
+        </div>
+      </section>
+
+      <!-- SECCIÓN INFERIOR DIVIDIDA EN TRES -->
+      <section class="bottom-three-grid">
+        
+        <!-- 1. ACTIVIDADES DE CLASE -->
+        <article class="action-card card-clase">
+          <div>
+            <span class="card-badge">01 // Actividades de Clase</span>
+            <h3>Actividades Prácticas Guiadas</h3>
+            
+            <div class="activity-item">
+              <h4>Actividad guiada 1: "Cadena de custodia y primera respuesta"</h4>
+              <p>En equipos, simular una escena con una USB y un equipo encendido; documentar estado, aplicar orden de volatilidad, llenar formato de cadena de custodia y justificar decisiones.</p>
+              <span class="product-tag">Producto: Formato completado y reflexión grupal</span>
+            </div>
+
+            <div class="activity-item">
+              <h4>Actividad guiada 2: "Imagen forense y verificación hash"</h4>
+              <p>Con herramienta de clonado (dd, FTK Imager o similar), adquirir imagen de partición de prueba, calcular hash MD5/SHA-256 antes y después y comparar.</p>
+              <span class="product-tag">Producto: Reporte con comandos, hashes y conclusión</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. ACTIVIDADES DE PRÁCTICA -->
+        <article class="action-card card-practica">
+          <div>
+            <span class="card-badge">02 // Actividades de Práctica</span>
+            <h3>Actividades Autónomas</h3>
+
+            <div class="activity-item">
+              <h4>Actividad autónoma 1: "Análisis de cibercrimen y marco legal"</h4>
+              <p>Investigar un caso real de cibercrimen, clasificarlo según tipología, identificar evidencia digital involucrada y legislación aplicable en su país.</p>
+              <span class="product-tag">Entregable: Informe de 2–3 páginas con referencias</span>
+            </div>
+
+            <div class="activity-item">
+              <h4>Actividad autónoma 2: "Borrador de peritaje informático"</h4>
+              <p>Elaborar informe pericial simulado (carátula, objetivos, metodología, hallazgos, conclusiones y anexos) aplicando estándares ISO/IEC 27037 y NIST.</p>
+              <span class="product-tag">Entregable: Documento pericial simulado</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. EXAMEN -->
+        <article class="action-card card-examen">
+          <div>
+            <span class="card-badge">03 // Examen</span>
+            <h3>Autoevaluación Unidad I</h3>
+            <div class="activity-item">
+              <h4>Cuestionario de Opción Múltiple</h4>
+              <p>Evalúa tu dominio sobre concepto de cómputo forense, tipología de cibercrímenes, orden de volatilidad, normas ISO/IEC 27037, hashes, código de ética y peritaje informático.</p>
+              <span class="product-tag" style="color: var(--accent-amber);">Reactivos: 10 preguntas con calificación inmediata</span>
+            </div>
+          </div>
+          <a href="examen.html" class="btn-action btn-amber">Resolver Examen Ahora</a>
+        </article>
+
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>
